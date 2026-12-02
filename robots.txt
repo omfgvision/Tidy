@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tidy.cold.monster/sitemap.xml
+
