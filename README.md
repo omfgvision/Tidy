@@ -2,11 +2,13 @@
 
 Tidy is a browser-based toolkit for compressing and converting files.
 
-Use it at [tidy.cold.monster](https://tidy.cold.monster/). Files can stay on your device while you work.
+Use it at [tidy.cold.monster](https://tidy.cold.monster/). Tidy processes files on your device. Files are never uploaded to a server because Tidy has no server-side file service.
 
 The site supports common document, image, audio, video, and archive workflows. The supported formats and conversion rules are listed in the [format guide](formats/).
 
 ## Development
+
+Tidy was built with AI-assisted coding and reviewed and tested by a human.
 
 Serve this directory with any static web server, then open it in a browser.
 
