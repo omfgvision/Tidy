@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <style>
+    :root{--bg:#f7f4ee;--ink:#1b1a17;--body:#e7e2d2}
+    .bg{fill:var(--bg)} .ink{fill:var(--ink)} .line{stroke:var(--ink);fill:none;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+  <rect class="bg" width="120" height="120" rx="24"/>
+  <path class="line" d="M64 8 L54 62" stroke-width="9"/>
+  <path class="ink" d="M54 62 C50 58 34 58 30 66 C41 64 47 68 49 74 C52 68 58 66 66 68 C72 70 76 66 84 68 C78 60 68 58 62 62 C58 65 57 60 54 62Z"/>
+  <g transform="translate(0,4)">
+    <path class="line" d="M22 74 C18 96 26 108 40 112 C60 118 78 110 84 96 C88 86 82 78 70 78 C50 74 32 66 22 74Z" fill="var(--body)" stroke-width="6"/>
+    <path class="line" d="M30 92 L28 108 M42 96 L41 112 M55 97 L56 113 M68 94 L71 109" stroke-width="3.5"/>
+  </g>
+  <circle class="ink" cx="52" cy="80" r="3.6"/>
+  <circle class="ink" cx="66" cy="79" r="3.6"/>
+  <path class="line" d="M55 89 Q60 93 65 89" stroke-width="3"/>
+</svg>
+
