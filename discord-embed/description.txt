@@ -1,0 +1,1 @@
+A privacy-focused, local-first file compressor and converter. Processes files on your device in the browser whenever technically possible, instead of uploading them to a server.
