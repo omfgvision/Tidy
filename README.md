@@ -2,19 +2,15 @@
 
 Tidy is a browser-based toolkit for compressing and converting files.
 
-It runs in the browser, so files can stay on your device while you work. The site supports common document, image, audio, video, and archive workflows. The supported formats and conversion rules are listed in the [format guide](formats/).
+Use it at [tidy.cold.monster](https://tidy.cold.monster/). Files can stay on your device while you work.
 
-## Run locally
+The site supports common document, image, audio, video, and archive workflows. The supported formats and conversion rules are listed in the [format guide](formats/).
 
-Serve this directory with any static web server, then open the site in a browser.
+## Development
 
-For example:
+Serve this directory with any static web server, then open it in a browser.
 
     python3 -m http.server 8000
-
-Open <http://localhost:8000>.
-
-## Tests
 
 The tests use Node.js:
 
