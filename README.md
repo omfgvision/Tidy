@@ -6,6 +6,10 @@ Use it at [tidy.cold.monster](https://tidy.cold.monster/). Tidy processes files 
 
 The site supports common document, image, audio, video, and archive workflows. The supported formats and conversion rules are listed in the [format guide](formats/).
 
+## Version
+
+This repository is the latest open source release, Tidy build 1.0.21. The live site may be ahead of this version. The public source will be updated when possible, but it may remain several weeks behind the live build.
+
 ## Development
 
 Tidy was built with AI-assisted coding and reviewed and tested by a human.
